@@ -4,7 +4,7 @@
 
 # Q1 Principle of Generating Body-Fitted Grids Using Elliptic Equations
 
-Laplacian smoothing with orthogonality and spacing control is used to generate high-quality body-fitted meshes.
+Laplacian smoothing with orthogonality and spacing control is used to generate high-quality body-fitted meshes with Taichi acceleration
 
 <p align="center">
   <img src="img/jacobi_grid_intersect_modify.png" width="60%">
@@ -18,13 +18,13 @@ Laplacian smoothing with orthogonality and spacing control is used to generate h
 
 We use the SIMPLE algorithm to solve the two-dimensional incompressible Navier–Stokes equations in a square cavity of size \(L = 1\), where the top lid moves with a uniform velocity \(U\).
 
-A Taichi implementation of a multigrid solver from the Physics Simulation class is applied.
+Also a Taichi implementation of a multigrid solver from the Physics Simulation class.
 
 <p align="center">
-  <img src="img/raytrace_nee.png" width="100%">
+  <img src="img/p_loaded_streamlines_400_mid.png" width="100%">
 </p>
 
-<p align="center"><em>Re = 400 with midpoint scheme</em></p>
+<p align="center"><em>Re = 400 with midpoint scheme, streamlines visualization</em></p>
 
 ---
 
